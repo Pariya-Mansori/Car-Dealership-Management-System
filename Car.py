@@ -27,6 +27,9 @@ class Car:
         f"{'=' * 40}"
     )
         
+    def __repr__(self):
+        return (f"{self.id}. make:{self.make} model:{self.model} year:{self.year} mileage:{self.odometer} price:{self.price}")
+        
         
         
         
