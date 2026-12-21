@@ -9,6 +9,7 @@ class Validation:
     menu_choice_pattern = r"^([1-9]|10)$"
     make_pattern = r"^[A-Za-z]+([ -][A-Za-z]+)?$"
     model_pattern = r"^[A-Za-z0-9]+([ -][A-Za-z0-9]+)?$"
+    id_pattern = r"^[1-9]\d*$"
 
     @staticmethod
     def valid_input(pattern, value):  # for price|odometer|make|model|menu_choice
@@ -27,3 +28,5 @@ class Validation:
             return False
 
         return True
+    
+    
